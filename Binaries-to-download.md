@@ -1,6 +1,6 @@
 # RPC wallet 
 
-* Mac OS wallet [DMG file](https://github.com/RealPoints/RPC-wallet/raw/master/binary/mac/RealPointCoin-Qt_v1.0.7.2.dmg) 
+* Mac OS wallet 1.0.9.0 [DMG file](https://github.com/MaxSmile/RealPointCoinQt/raw/master/binary/mac/RealPointCoin-Qt_v1.0.9.0.dmg) 
 * Windows wallet [EXE file](https://github.com/MaxSmile/RealPointCoinQt/raw/master/binary/win/RPC_1.0.7.0.zip)
 * Linux wallet [Ubuntu binary](https://github.com/MaxSmile/RealPointCoinQt/raw/master/binary/ubuntu/RPC.zip)
 
